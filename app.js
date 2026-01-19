@@ -1,2 +1,2 @@
-num = 10;
-console.log(num+9*67);
+num = 1091;
+console.log(num+8*17);
